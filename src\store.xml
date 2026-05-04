@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<store>
+    <product UnitPrice="100" label="notebook90" number="p1"/>
+    <product UnitPrice="300" label="notebook120" number="p2"/>
+    <product UnitPrice="30" label="pen-bic" number="p3"/>
+    <invoice totalPrice="690">
+        <soldProduct Quantity="3" Refp="p3"/>
+        <soldProduct Quantity="2" Refp="p2"/>
+    </invoice>
+    <invoice totalPrice="360">
+        <soldProduct Quantity="3" Refp="p1"/>
+        <soldProduct Quantity="2" Refp="p3"/>
+    </invoice>
+</store>

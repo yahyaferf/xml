@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XMLDocument.xml to edit this template
+-->
+
+
+<store>
+<product number="p1" label="notebook90" UnitPrice="100" />
+<product number="p2" label="notebook120" UnitPrice="300" />
+<product number="p3" label="pen-bic" UnitPrice="30" />
+<invoice totalPrice="690">
+<soldProduct Refp="p3" Quantity="3" />
+<soldProduct Refp="p2" Quantity="2" />
+</invoice>
+<invoice totalPrice="360">
+<soldProduct Refp="p1" Quantity="3" />
+<soldProduct Refp="p3" Quantity="2" />
+</invoice>
+</store>
